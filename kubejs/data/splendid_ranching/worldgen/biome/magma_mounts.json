@@ -27,7 +27,8 @@
         [
             "splendid_ranching:magma_mounts/lava_lake_placed",
             "splendid_ranching:magma_mounts/lava_river_placed",
-            "splendid_ranching:magma_mounts/fossil_placed"
+            "splendid_ranching:magma_mounts/fossil_placed",
+            "splendid_ranching:magma_mounts/twisted_tree_placed"
         ],
         [ ],
         [
