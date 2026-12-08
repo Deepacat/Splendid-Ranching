@@ -1,32 +1,35 @@
 {
-  "type": "minecraft:random_patch",
+  "type": "minecraft:flower",
   "config": {
     "feature": {
       "feature": {
         "type": "minecraft:simple_block",
         "config": {
           "to_place": {
-            "type": "minecraft:weighted_state_provider",
-            "entries": [
+            "type": "minecraft:dual_noise_provider",
+            "noise": {
+              "amplitudes": [1],
+              "firstOctave": -3
+            },
+            "scale": 1,
+            "seed": 2345,
+            "slow_noise": {
+              "amplitudes": [1],
+              "firstOctave": -10
+            },
+            "slow_scale": 1,
+            "states": [
               {
-                "weight": 10,
-                "data": {
-                  "Name": "botania:white_mushroom"
-                }
+                "Name": "botania:white_mushroom"
               },
               {
-                "weight": 10,
-                "data": {
-                  "Name": "botania:light_gray_mushroom"
-                }
+                "Name": "botania:light_gray_mushroom"
               },
               {
-                "weight": 10,
-                "data": {
-                  "Name": "botania:gray_mushroom"
-                }
+                "Name": "botania:gray_mushroom"
               }
-            ]
+            ],
+            "variety": [1, 3]
           }
         }
       },
@@ -40,8 +43,8 @@
         }
       ]
     },
-    "tries": 32,
-    "xz_spread": 7,
-    "y_spread": 3
+    "tries": 96,
+    "xz_spread": 6,
+    "y_spread": 2
   }
 }
