@@ -23,12 +23,12 @@
         "minCount": 4,
         "weight": 2
       },
-			{
-				"type": "splendid_slimes:splendid_slime",
-				"maxCount": 4,
-				"minCount": 2,
-				"weight": 10
-			}
+      {
+        "type": "splendid_slimes:splendid_slime",
+        "maxCount": 4,
+        "minCount": 2,
+        "weight": 10
+      }
     ]
   },
   "spawn_costs": { },
@@ -41,7 +41,9 @@
       "atmospheric:dune_rock",
       "atmospheric:patch_arid_sprouts"
     ],
-    [ ],
+    [
+      "splendid_ranching:opal_desert/opal_oasis_placed"
+    ],
     [
       "minecraft:amethyst_geode"
     ],
@@ -58,6 +60,7 @@
       "minecraft:patch_dead_bush_2",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
+      "splendid_ranching:opal_desert/opal_oasis_tree_placed",
       "minecraft:patch_sugar_cane_desert",
       "minecraft:patch_pumpkin",
       "minecraft:patch_cactus_desert"
