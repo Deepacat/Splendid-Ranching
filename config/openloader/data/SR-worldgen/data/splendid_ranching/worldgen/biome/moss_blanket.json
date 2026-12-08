@@ -26,7 +26,17 @@
   "features": [
     [
       "splendid_ranching:moss_blanket/honey_lake_placed",
-      "splendid_ranching:moss_blanket/myonite_spike_placed"
+      "splendid_ranching:moss_blanket/melon_placed",
+      "splendid_ranching:moss_blanket/pumpkin_placed",
+      "splendid_ranching:moss_blanket/mushroom_shelf_placed",
+      "splendid_ranching:moss_blanket/huge_red_mushroom",
+      "splendid_ranching:moss_blanket/moss_placed",
+      "splendid_ranching:moss_blanket/sweet_berry_placed",
+      "splendid_ranching:moss_blanket/passion_vines_placed",
+      "splendid_ranching:moss_blanket/flower_placed",
+      "splendid_ranching:moss_blanket/mushroom_placed",
+      "splendid_ranching:moss_blanket/azalea_tree_placed",
+      "splendid_ranching:grass_placed"
     ],
     [],
     [
