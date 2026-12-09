@@ -1140,14 +1140,6 @@
     "curseForgeHash": 3115754379,
     "modrinthHash": "c9bb3c228ff46ee5547e247c80433d0393408427"
   },
-  "OpenLoader-Forge-1.20.1-19.0.5.jar": {
-    "jarName": "OpenLoader-Forge-1.20.1-19.0.5.jar",
-    "modId": "openloader",
-    "name": "OpenLoader",
-    "version": "19.0.5",
-    "curseForgeHash": 692457962,
-    "modrinthHash": "a0d862da2dd1dc21d00e64508f56e45d31639686"
-  },
   "Patchouli-1.20.1-85-FORGE.jar": {
     "jarName": "Patchouli-1.20.1-85-FORGE.jar",
     "modId": "patchouli",
@@ -1155,14 +1147,6 @@
     "version": "1.20.1-85-FORGE",
     "curseForgeHash": 1383309397,
     "modrinthHash": "d4614507d6e4c7cb464bba5eca891978272062ef"
-  },
-  "picturemode-forge-1.1.6+1.20.1.jar": {
-    "jarName": "picturemode-forge-1.1.6+1.20.1.jar",
-    "modId": "picturemode",
-    "name": "Picture Mode",
-    "version": "1.1.6+1.20.1",
-    "curseForgeHash": 894434078,
-    "modrinthHash": "ed075fed82c1f3e9fc62c2b385a9d5204882863b"
   },
   "Placebo-1.20.1-8.6.3.jar": {
     "jarName": "Placebo-1.20.1-8.6.3.jar",

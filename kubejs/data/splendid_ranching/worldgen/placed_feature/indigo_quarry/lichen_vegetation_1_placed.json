@@ -1,5 +1,5 @@
 {
-  "feature": "splendid_ranching:indigo_quarry/mushroom_configured",
+  "feature": "splendid_ranching:indigo_quarry/lichen_vegetation_1_configured",
   "placement": [
     {
       "type": "minecraft:count",
@@ -20,13 +20,15 @@
       "direction_of_search": "down",
       "max_steps": 1,
       "target_condition": {
-        "type": "minecraft:matching_blocks",
-        "blocks": "botania:metamorphic_fungal_stone"
+        "type": "minecraft:would_survive",
+        "state": {
+          "Name": "galosphere:lichen_roots"
+        }
       }
     },
     {
       "type": "minecraft:rarity_filter",
-      "chance": 4
+      "chance": 2
     }
   ]
 }

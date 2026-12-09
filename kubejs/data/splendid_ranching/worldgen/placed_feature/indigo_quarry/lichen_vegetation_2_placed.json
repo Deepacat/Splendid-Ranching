@@ -1,9 +1,9 @@
 {
-  "feature": "splendid_ranching:indigo_quarry/vegitation_configured",
+  "feature": "splendid_ranching:indigo_quarry/lichen_vegetation_2_configured",
   "placement": [
     {
       "type": "minecraft:count",
-      "count": 4
+      "count": 3
     },
     {
       "type": "minecraft:in_square"

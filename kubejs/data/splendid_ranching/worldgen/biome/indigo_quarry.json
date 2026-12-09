@@ -1,6 +1,6 @@
 {
   "carvers": {
-    "air": []
+    "air": [ ]
   },
   "downfall": 0.0,
   "effects": {
@@ -27,31 +27,35 @@
     [
       "splendid_ranching:indigo_quarry/chorus_placed",
       "splendid_ranching:indigo_quarry/glow_shroom_placed",
-      "splendid_ranching:indigo_quarry/vegitation_placed",
-      "splendid_ranching:indigo_quarry/mushroom_placed",
-      "splendid_ranching:indigo_quarry/huge_blue_mushroom"
+      "splendid_ranching:indigo_quarry/lichen_vegetation_1_placed",
+      "splendid_ranching:indigo_quarry/lichen_vegetation_2_placed",
+      "splendid_ranching:indigo_quarry/shimmering_mushrooms_placed",
+      "splendid_ranching:indigo_quarry/huge_blue_mushroom",
+      "splendid_ranching:indigo_quarry/end_rock_placed"
     ],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    []
+    [ ],
+    [ ],
+    [ ],
+    [ ],
+    [ ],
+    [ ],
+    [ ],
+    [
+      "splendid_ranching:indigo_quarry/glow_lichen_placed"
+    ],
+    [ ]
   ],
   "has_precipitation": false,
-  "spawn_costs": {},
+  "spawn_costs": { },
   "spawners": {
-    "ambient": [],
-    "axolotls": [],
+    "ambient": [ ],
+    "axolotls": [ ],
     "creature": [
       {
         "type": "minecraft:mooshroom",
         "maxCount": 4,
-        "minCount": 4,
-        "weight": 2
+        "minCount": 3,
+        "weight": 4
       },
       {
         "type": "splendid_slimes:splendid_slime",
@@ -60,24 +64,24 @@
         "weight": 10
       }
     ],
-    "misc": [],
-    "monster": [],
-    "underground_water_creature": [],
+    "misc": [ ],
+    "monster": [ ],
+    "underground_water_creature": [ ],
     "water_ambient": [
       {
         "type": "minecraft:salmon",
-        "maxCount": 5,
-        "minCount": 1,
+        "maxCount": 7,
+        "minCount": 3,
         "weight": 5
       },
       {
         "type": "minecraft:cod",
         "maxCount": 5,
-        "minCount": 1,
+        "minCount": 3,
         "weight": 5
       }
     ],
-    "water_creature": []
+    "water_creature": [ ]
   },
   "temperature": 0.8
 }

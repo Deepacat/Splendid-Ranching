@@ -9,13 +9,13 @@
             "type": "minecraft:weighted_state_provider",
             "entries": [
               {
-                "weight": 90,
+                "weight": 40,
                 "data": {
-                  "Name": "galosphere:lichen_roots"
+                  "Name": "quark:glow_lichen_growth"
                 }
               },
               {
-                "weight": 10,
+                "weight": 60,
                 "data": {
                   "Name": "galosphere:bowl_lichen"
                 }
@@ -34,7 +34,7 @@
         }
       ]
     },
-    "tries": 32,
+    "tries": 16,
     "xz_spread": 7,
     "y_spread": 3
   }

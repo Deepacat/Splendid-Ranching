@@ -25,8 +25,8 @@
 	},
 	"features": [
 		[
-			"splendid_ranching:dry_reef/dry_tree_placed",
 			"splendid_ranching:grass_placed",
+			"splendid_ranching:dry_reef/dry_tree_placed",
 			"splendid_ranching:dry_reef/carrots_placed",
 			"splendid_ranching:dry_reef/potatoes_placed",
 			"splendid_ranching:dry_reef/tomatoes_placed",

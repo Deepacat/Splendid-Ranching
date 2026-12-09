@@ -1,0 +1,52 @@
+{
+  "type": "lithostitched:composite",
+  "config": {
+    "features": [
+      {
+        "feature": {
+          "type": "minecraft:forest_rock",
+          "config": {
+            "state": {
+              "Name": "minecraft:end_stone"
+            }
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "minecraft:disk",
+          "config": {
+            "state_provider": {
+              "fallback": {
+                "type": "minecraft:weighted_state_provider",
+                "entries": [
+                  {
+                    "weight": 90,
+                    "data": {
+                      "Name": "minecraft:end_stone"
+                    }
+                  },
+                  {
+                    "weight": 10,
+                    "data": {
+                      "Name": "minecraft:deepslate"
+                    }
+                  }
+                ]
+              },
+              "rules": []
+            },
+            "radius": 2,
+            "half_height": 1,
+            "target": {
+              "type": "minecraft:matching_blocks",
+              "blocks": ["minecraft:end_stone"]
+            }
+          }
+        },
+        "placement": []
+      }
+    ]
+  }
+}
