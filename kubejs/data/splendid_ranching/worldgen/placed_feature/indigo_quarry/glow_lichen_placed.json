@@ -1,5 +1,5 @@
 {
-  "feature": "minecraft:glow_lichen",
+  "feature": "splendid_ranching:indigo_quarry/glow_lichen_configured",
   "placement": [
     {
       "type": "minecraft:count",
