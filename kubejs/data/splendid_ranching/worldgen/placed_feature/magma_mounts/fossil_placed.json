@@ -1,9 +1,215 @@
 {
-  "feature": "splendid_ranching:magma_mounts/fossil_configured",
+  "feature": {
+    "type": "lithostitched:weighted_selector",
+    "config": {
+      "features": [
+        {
+          "weight": 2,
+          "data": {
+            "feature": {
+              "type": "lithostitched:composite",
+              "config": {
+                "placement_type": "cancel_on_failure",
+                "features": [
+                  {
+                    "feature": {
+                      "type": "lithostitched:structure_template",
+                      "config": {
+                        "template": "minecraft:fossil/spine_1",
+                        "processors": "splendid_ranching:magma_mounts/fossil_combined",
+                        "rotation": "none"
+                      }
+                    },
+                    "placement": []
+                  }
+                ]
+              }
+            },
+            "placement": []
+          }
+        },
+        {
+          "weight": 2,
+          "data": {
+            "feature": {
+              "type": "lithostitched:composite",
+              "config": {
+                "placement_type": "cancel_on_failure",
+                "features": [
+                  {
+                    "feature": {
+                      "type": "lithostitched:structure_template",
+                      "config": {
+                        "template": "minecraft:fossil/spine_2",
+                        "processors": "splendid_ranching:magma_mounts/fossil_combined",
+                        "rotation": "none"
+                      }
+                    },
+                    "placement": []
+                  }
+                ]
+              }
+            },
+            "placement": []
+          }
+        },
+        {
+          "weight": 2,
+          "data": {
+            "feature": {
+              "type": "lithostitched:composite",
+              "config": {
+                "placement_type": "cancel_on_failure",
+                "features": [
+                  {
+                    "feature": {
+                      "type": "lithostitched:structure_template",
+                      "config": {
+                        "template": "minecraft:fossil/spine_3",
+                        "processors": "splendid_ranching:magma_mounts/fossil_combined",
+                        "rotation": "none"
+                      }
+                    },
+                    "placement": []
+                  }
+                ]
+              }
+            },
+            "placement": []
+          }
+        },
+        {
+          "weight": 2,
+          "data": {
+            "feature": {
+              "type": "lithostitched:composite",
+              "config": {
+                "placement_type": "cancel_on_failure",
+                "features": [
+                  {
+                    "feature": {
+                      "type": "lithostitched:structure_template",
+                      "config": {
+                        "template": "minecraft:fossil/spine_4",
+                        "processors": "splendid_ranching:magma_mounts/fossil_combined",
+                        "rotation": "none"
+                      }
+                    },
+                    "placement": []
+                  }
+                ]
+              }
+            },
+            "placement": []
+          }
+        },
+        {
+          "weight": 1,
+          "data": {
+            "feature": {
+              "type": "lithostitched:composite",
+              "config": {
+                "placement_type": "cancel_on_failure",
+                "features": [
+                  {
+                    "feature": {
+                      "type": "lithostitched:structure_template",
+                      "config": {
+                        "template": "minecraft:fossil/skull_1",
+                        "processors": "splendid_ranching:magma_mounts/fossil_combined",
+                        "rotation": "clockwise_90"
+                      }
+                    },
+                    "placement": []
+                  }
+                ]
+              }
+            },
+            "placement": []
+          }
+        },
+        {
+          "weight": 1,
+          "data": {
+            "feature": {
+              "type": "lithostitched:composite",
+              "config": {
+                "placement_type": "cancel_on_failure",
+                "features": [
+                  {
+                    "feature": {
+                      "type": "lithostitched:structure_template",
+                      "config": {
+                        "template": "minecraft:fossil/skull_2",
+                        "processors": "splendid_ranching:magma_mounts/fossil_combined",
+                        "rotation": "clockwise_90"
+                      }
+                    },
+                    "placement": []
+                  }
+                ]
+              }
+            },
+            "placement": []
+          }
+        },
+        {
+          "weight": 1,
+          "data": {
+            "feature": {
+              "type": "lithostitched:composite",
+              "config": {
+                "placement_type": "cancel_on_failure",
+                "features": [
+                  {
+                    "feature": {
+                      "type": "lithostitched:structure_template",
+                      "config": {
+                        "template": "minecraft:fossil/skull_3",
+                        "processors": "splendid_ranching:magma_mounts/fossil_combined",
+                        "rotation": "clockwise_90"
+                      }
+                    },
+                    "placement": []
+                  }
+                ]
+              }
+            },
+            "placement": []
+          }
+        },
+        {
+          "weight": 1,
+          "data": {
+            "feature": {
+              "type": "lithostitched:composite",
+              "config": {
+                "placement_type": "cancel_on_failure",
+                "features": [
+                  {
+                    "feature": {
+                      "type": "lithostitched:structure_template",
+                      "config": {
+                        "template": "minecraft:fossil/skull_4",
+                        "processors": "splendid_ranching:magma_mounts/fossil_combined",
+                        "rotation": "clockwise_90"
+                      }
+                    },
+                    "placement": []
+                  }
+                ]
+              }
+            },
+            "placement": []
+          }
+        }
+      ]
+    }
+  },
   "placement": [
     {
       "type": "minecraft:rarity_filter",
-      "chance": 3
+      "chance": 24
     },
     {
       "type": "minecraft:in_square"
@@ -11,6 +217,75 @@
     {
       "type": "minecraft:heightmap",
       "heightmap": "WORLD_SURFACE_WG"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:all_of",
+        "predicates": [
+          {
+            "type": "minecraft:matching_blocks",
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "blocks": "minecraft:air"
+          },
+          {
+            "type": "minecraft:solid",
+            "offset": [
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "type": "minecraft:solid",
+            "offset": [
+              2,
+              -1,
+              2
+            ]
+          },
+          {
+            "type": "minecraft:solid",
+            "offset": [
+              -2,
+              -1,
+              2
+            ]
+          },
+          {
+            "type": "minecraft:solid",
+            "offset": [
+              2,
+              -1,
+              -2
+            ]
+          },
+          {
+            "type": "minecraft:solid",
+            "offset": [
+              -2,
+              -1,
+              -2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "lithostitched:offset",
+      "y_offset": {
+        "type": "minecraft:uniform",
+        "value": {
+          "min_inclusive": -3,
+          "max_inclusive": -2
+        }
+      },
+      "x_offset": 0,
+      "z_offset": 0
     },
     {
       "type": "minecraft:biome"
