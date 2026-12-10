@@ -1,0 +1,11 @@
+{
+  "processors": [
+    {
+      "processor_type": "lithostitched:reference",
+      "processor_lists": [
+        "minecraft:fossil_rot",
+        "splendid_ranching:magma_mounts/fossil_coal_gradient"
+      ]
+    }
+  ]
+}
