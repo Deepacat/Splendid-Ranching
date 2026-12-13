@@ -16,8 +16,7 @@
                       "type": "lithostitched:structure_template",
                       "config": {
                         "template": "minecraft:fossil/spine_1",
-                        "processors": "splendid_ranching:magma_mounts/fossil_combined",
-                        "rotation": "none"
+                        "processors": "splendid_ranching:magma_mounts/fossil_combined"
                       }
                     },
                     "placement": []
@@ -41,8 +40,7 @@
                       "type": "lithostitched:structure_template",
                       "config": {
                         "template": "minecraft:fossil/spine_2",
-                        "processors": "splendid_ranching:magma_mounts/fossil_combined",
-                        "rotation": "none"
+                        "processors": "splendid_ranching:magma_mounts/fossil_combined"
                       }
                     },
                     "placement": []
@@ -66,8 +64,7 @@
                       "type": "lithostitched:structure_template",
                       "config": {
                         "template": "minecraft:fossil/spine_3",
-                        "processors": "splendid_ranching:magma_mounts/fossil_combined",
-                        "rotation": "none"
+                        "processors": "splendid_ranching:magma_mounts/fossil_combined"
                       }
                     },
                     "placement": []
@@ -91,8 +88,7 @@
                       "type": "lithostitched:structure_template",
                       "config": {
                         "template": "minecraft:fossil/spine_4",
-                        "processors": "splendid_ranching:magma_mounts/fossil_combined",
-                        "rotation": "none"
+                        "processors": "splendid_ranching:magma_mounts/fossil_combined"
                       }
                     },
                     "placement": []
@@ -116,8 +112,7 @@
                       "type": "lithostitched:structure_template",
                       "config": {
                         "template": "minecraft:fossil/skull_1",
-                        "processors": "splendid_ranching:magma_mounts/fossil_combined",
-                        "rotation": "clockwise_90"
+                        "processors": "splendid_ranching:magma_mounts/fossil_combined"
                       }
                     },
                     "placement": []
@@ -141,8 +136,7 @@
                       "type": "lithostitched:structure_template",
                       "config": {
                         "template": "minecraft:fossil/skull_2",
-                        "processors": "splendid_ranching:magma_mounts/fossil_combined",
-                        "rotation": "clockwise_90"
+                        "processors": "splendid_ranching:magma_mounts/fossil_combined"
                       }
                     },
                     "placement": []
@@ -166,8 +160,7 @@
                       "type": "lithostitched:structure_template",
                       "config": {
                         "template": "minecraft:fossil/skull_3",
-                        "processors": "splendid_ranching:magma_mounts/fossil_combined",
-                        "rotation": "clockwise_90"
+                        "processors": "splendid_ranching:magma_mounts/fossil_combined"
                       }
                     },
                     "placement": []
@@ -191,8 +184,7 @@
                       "type": "lithostitched:structure_template",
                       "config": {
                         "template": "minecraft:fossil/skull_4",
-                        "processors": "splendid_ranching:magma_mounts/fossil_combined",
-                        "rotation": "clockwise_90"
+                        "processors": "splendid_ranching:magma_mounts/fossil_combined"
                       }
                     },
                     "placement": []
@@ -209,7 +201,7 @@
   "placement": [
     {
       "type": "minecraft:rarity_filter",
-      "chance": 24
+      "chance": 18
     },
     {
       "type": "minecraft:in_square"
