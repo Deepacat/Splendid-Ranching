@@ -32,6 +32,7 @@
 /servers.dat_old
 /hs_err*
 /data/
+/.mixin.out/
 
 # Pakku
 /build/

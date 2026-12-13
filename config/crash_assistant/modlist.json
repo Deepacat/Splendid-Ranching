@@ -570,6 +570,14 @@
     "curseForgeHash": 3081688599,
     "modrinthHash": "28ba16619a1fbcbf46f9ed327e8dc7ae339439ac"
   },
+  "emiffect-forge-1.1.2+mc1.20.1.jar": {
+    "jarName": "emiffect-forge-1.1.2+mc1.20.1.jar",
+    "modId": "emiffect",
+    "name": "EMIffect",
+    "version": "1.1.2+mc1.20.1",
+    "curseForgeHash": 2060908275,
+    "modrinthHash": "cb87cd6b12e3a9cc5bbb979406d310fe50cd92a6"
+  },
   "enhanced_mushrooms-5.0.0.jar": {
     "jarName": "enhanced_mushrooms-5.0.0.jar",
     "modId": "enhanced_mushrooms",
@@ -1020,6 +1028,14 @@
     "curseForgeHash": 592634454,
     "modrinthHash": "7843a1d6fcb1fd5cb10e2e4296bea595cc8ffe8a"
   },
+  "meed-1.20.1-8.6.0.jar": {
+    "jarName": "meed-1.20.1-8.6.0.jar",
+    "modId": "meed",
+    "name": "Moderately Enough Effect Descriptions",
+    "version": "8.6.0",
+    "curseForgeHash": 249234652,
+    "modrinthHash": "4e232e3eef982cca947abd854499bdc94ade10a1"
+  },
   "melody_forge_1.0.3_MC_1.20.1-1.20.4.jar": {
     "jarName": "melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
     "modId": "melody",
@@ -1155,6 +1171,14 @@
     "version": "19.0.5",
     "curseForgeHash": 692457962,
     "modrinthHash": "a0d862da2dd1dc21d00e64508f56e45d31639686"
+  },
+  "particle_effects-1.20.1-Forge-1.0.1.jar": {
+    "jarName": "particle_effects-1.20.1-Forge-1.0.1.jar",
+    "modId": "particle_effects",
+    "name": "Particle Effects",
+    "version": "1.0.1",
+    "curseForgeHash": 4008583984,
+    "modrinthHash": "ec35daee21c7c8acf067699c67f08135ca9f8fa4"
   },
   "Patchouli-1.20.1-85-FORGE.jar": {
     "jarName": "Patchouli-1.20.1-85-FORGE.jar",
@@ -1459,6 +1483,14 @@
     "version": "2.0.43",
     "curseForgeHash": 2891025195,
     "modrinthHash": "2fd01fd319d19cf8ce544fe13ca974d256986a6b"
+  },
+  "StylishEffects-v8.0.4-1.20.1-Forge.jar": {
+    "jarName": "StylishEffects-v8.0.4-1.20.1-Forge.jar",
+    "modId": "stylisheffects",
+    "name": "Stylish Effects",
+    "version": "8.0.4",
+    "curseForgeHash": 3271594798,
+    "modrinthHash": "59875211e95b9bc0e5014e970ec025fd11e51875"
   },
   "supplementaries-1.20-3.1.45-forge.jar": {
     "jarName": "supplementaries-1.20-3.1.45-forge.jar",

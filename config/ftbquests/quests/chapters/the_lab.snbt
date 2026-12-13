@@ -10,7 +10,7 @@
 	images: [
 		{
 			height: 1.0d
-			image: "jei:textures/jei/atlas/gui/icons/arrow_next.png"
+			image: "jei:textures/gui/sprites/icons/arrow_next.png"
 			order: 1
 			rotation: 0.0d
 			width: 1.0d
@@ -19,7 +19,7 @@
 		}
 		{
 			height: 1.0d
-			image: "jei:textures/jei/atlas/gui/icons/arrow_previous.png"
+			image: "jei:textures/gui/sprites/icons/arrow_previous.png"
 			order: 1
 			rotation: 0.0d
 			width: 1.0d
