@@ -1,5 +1,30 @@
-// The main slime definitions file,
-// all slimes entries here will be generated
+/*
+The main slime definitions file, every entry in this list is added to data within
+`server_scripts/slimes/slimeDataGeneration.js`
+
+To add, remove, or modify slimes this file should be edited.
+Manages: Name, trait, color, diet, and more.
+
+(See the wiki for more information on how to add slimes, and what each field does)
+Definition documentation: <https://github.com/Chakyl/splendid-slimes/wiki/Tutorial:-Creating-Custom-Slimes>
+Trait list: <https://github.com/Chakyl/splendid-slimes/wiki/Slime-Traits>
+
+Note that "ftb_quests_completion_id" and "slime_fusion_tier" are not used by the mod when written into data,
+they are read solely by custom scripts, and are required for certain scripts to work and display.
+Ensure all slime entries have BOTH values correctly set.
+
+ftb_quests_completion_id:
+    This value is the QUEST id of the slime task in the Gelapedia chapter, NOT the task. The full quest.
+    It can be copied when using edit mode by right-clicking the quest and hitting copy, remember NOT the task in the quest.
+slime_fusion_tier:
+    Currently only used within the tooltips script to display what tier a plort/slime/heart is when hovering those items.
+    (A slimes fusion tier is always one above the highest tier slime used to fuse the new slime.
+        E.g. A tier zero, one, OR two slime fused with another tier two slime would make a tier 3)
+
+The whole definitions object below is read and assigned to a JS const as "slimeBaseDefinitions" in globalServer.js
+for all server scripts to use without being re-read.
+*/
+
 {
     "abyssal": {
         "breed": "abyssal",
