@@ -464,11 +464,11 @@ for all server scripts to use without being re-read.
         "breed": "metallic",
         "name": "Metallic",
         "color": "#bebfd2",
-        "particle": { "item": "galosphere:silver_block" },
+        "particle": { "item": "galosphere:palladium_block" },
         "hat_y_offset": -0.55,
         "diet": "diet.splendid_slimes.metallic",
         "foods": [ { "tag": "forge:raw_materials" } ],
-        "favorite_food": { "item": "galosphere:raw_silver" },
+        "favorite_food": { "item": "galosphere:raw_palladium" },
         "traits": [ "largoless", "pompous" ],
         "ftb_quests_completion_id": "05FE873E813664F3",
         "slime_fusion_tier": "3"
@@ -525,7 +525,7 @@ for all server scripts to use without being re-read.
         "diet": "diet.splendid_slimes.nuclear",
         "foods": [ { "item": "alexscaves:uranium_rod" } ],
         "traits": [ "nuclear", "moody", "diverse", "friendly" ],
-        "negative_emit_effects": [ { "effect": "alexscaves:irradiated", "duration": 300, "amplifier": 4 } ],
+        "negative_emit_effects": [ { "effect": "alexscaves:irradiated", "duration": 300, "amplifier": 19 } ],
         "ftb_quests_completion_id": "7E5A4ACA36E06A22",
         "slime_fusion_tier": "5"
     },
@@ -543,6 +543,7 @@ for all server scripts to use without being re-read.
         ],
         "favorite_food": { "item": "minecraft:pufferfish" },
         "traits": [ "aquatic", "moody" ],
+        "negative_emit_effects": [ { "effect": "alexscaves:bubbled", "duration": 480, "amplifier": 0 } ],
         "ftb_quests_completion_id": "0319A496D4974231",
         "slime_fusion_tier": "1"
     },
@@ -554,7 +555,6 @@ for all server scripts to use without being re-read.
         "hat_y_offset": -0.5,
         "diet": "diet.splendid_slimes.orby",
         "foods": [ { "tag": "splendid_slimes:animal_spawn_eggs" } ],
-        "traits": [ "defiant", "handy", "inverse" ],
         "entities": [
             "minecraft:chicken",
             "minecraft:cow",
@@ -563,6 +563,7 @@ for all server scripts to use without being re-read.
             "minecraft:sheep"
         ],
         "favorite_entity": "minecraft:cow",
+        "traits": [ "defiant", "handy", "inverse" ],
         "innate_effects": [ { "effect": "minecraft:strength", "amplifier": 0 } ],
         "ftb_quests_completion_id": "1A6990DB1DE87EED",
         "slime_fusion_tier": "0"
@@ -627,6 +628,8 @@ for all server scripts to use without being re-read.
         "hat_y_offset": -0.55,
         "diet": "diet.splendid_slimes.quantum",
         "foods": [ { "item": "architects_palette:unobtanium" } ],
+        "positive_emit_effects": [ { "effect": "galosphere:astral", "duration": 1200, "amplifier": 0 } ], // Phase through blocks for a minute
+        "negative_emit_effects": [ { "effect": "galosphere:astral", "duration": 1200, "amplifier": 0 } ],
         "ftb_quests_completion_id": "26AFDD9B638581F9",
         "slime_fusion_tier": "5"
     },
