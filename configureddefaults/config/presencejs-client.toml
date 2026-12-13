@@ -1,0 +1,43 @@
+#Master toggle for PresenceJS.
+enabled = true
+#Discord application ID used for Rich Presence. Leave blank to supply it from KubeJS instead.
+clientId = ""
+#Optional Steam ID for Discord auto registration.
+steamId = ""
+#Whether the Discord application should be auto-registered with the local Discord client.
+autoRegister = false
+#Enable additional PresenceJS debug logging.
+debugLogging = false
+#Enable verbose logging from the Discord IPC library.
+verboseLogging = false
+#Default Discord activity type. Valid values include PLAYING, STREAMING, LISTENING, WATCHING, CUSTOM, and COMPETING.
+defaultActivityType = "PLAYING"
+#How often PresenceJS should push updates to Discord when nothing else changes.
+#Range: 1 ~ 1200
+updateIntervalTicks = 20
+#How many ticks to wait before retrying a failed Discord connection.
+#Range: 20 ~ 6000
+reconnectIntervalTicks = 100
+#Default large image asset key.
+defaultLargeImageKey = ""
+#Default large image hover text.
+defaultLargeImageText = "PresenceJS"
+#Default small image asset key.
+defaultSmallImageKey = ""
+#Default small image hover text.
+defaultSmallImageText = ""
+#Automatic details text while the player is not in a world.
+menuDetails = "In the menus"
+#Automatic state text while the player is not in a world.
+menuState = "Idle"
+#Automatic details text while playing singleplayer.
+singleplayerDetails = "Playing Singleplayer"
+#Automatic details text while playing multiplayer.
+multiplayerDetails = "Playing Multiplayer"
+#If enabled, automatic in-world presence uses the time when the world/server session started as the start timestamp.
+showWorldTimestamp = true
+#If enabled, automatic menu presence uses the Minecraft session start as the start timestamp.
+showMenuTimestamp = false
+#Enable Discord webhook HTTP functionality exposed through PresenceJS and KubeJS.
+webhookEnabled = false
+
