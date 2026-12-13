@@ -137,6 +137,8 @@
 			chest = true
 			ladder = true
 			beehive = true
+			closet = true
+			trapped_closet = true
 
 	[entries.leaves_type]
 

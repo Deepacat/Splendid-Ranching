@@ -63,7 +63,7 @@ kubejs/modpackData/**
 
 # Client configs (with exceptions below)
 /config/*client.*
-/config/emixx/*client.*
+/config/remi/remi.json
 /config/worldedit/
 
 !/config/defaultsettings/**
