@@ -256,6 +256,7 @@ for all server scripts to use without being re-read.
             { "item": "farmersdelight:vegetable_noodles" }
         ],
         "favorite_food": { "item": "minecraft:blue_orchid" },
+        "traits": [ "largoless", "pompous" ],
         "ftb_quests_completion_id": "3491F153A469180E",
         "slime_fusion_tier": "4"
     },
@@ -411,6 +412,12 @@ for all server scripts to use without being re-read.
             { "item": "quark:moss_paste" }
         ],
         "favorite_food": { "item": "quark:moss_paste" },
+        "ravenous_foods": [
+            { "food": { "tag": "forge:seeds" }, "hunger_amount": 250 },
+            { "food": { "item": "minecraft:bone_meal" }, "hunger_amount": 250 },
+            { "food": { "item": "quark:moss_paste" }, "hunger_amount": 500 }
+        ],
+        "traits": [ "photosynthesizing", "ravenous" ],
         "ftb_quests_completion_id": "28D85A3B22E4845F",
         "slime_fusion_tier": "0"
     },
@@ -423,6 +430,7 @@ for all server scripts to use without being re-read.
         "diet": "diet.splendid_slimes.magma",
         "foods": [ { "item": "minecraft:magma_block" }, { "item": "alexscaves:primal_magma" } ],
         "favorite_food": { "item": "alexscaves:primal_magma" },
+        "traits": [ "spiky", "flaming" ],
         "ftb_quests_completion_id": "2AFBCAC9F0546D94",
         "slime_fusion_tier": "2"
     },
@@ -435,6 +443,7 @@ for all server scripts to use without being re-read.
         "diet": "diet.splendid_slimes.magnetic",
         "foods": [ { "tag": "forge:ingots" } ],
         "favorite_food": { "item": "minecraft:iron_ingot" },
+        "traits": [ "moody", "dominant" ],
         "ftb_quests_completion_id": "1DC6F245FD83CEDB",
         "slime_fusion_tier": "2"
     },
@@ -445,8 +454,9 @@ for all server scripts to use without being re-read.
         "particle": { "item": "minecraft:pink_concrete" },
         "hat_y_offset": -0.55,
         "diet": "diet.splendid_slimes.mechanical",
-        "foods": [ { "item": "minecraft:andesite" }, { "item": "create:andesite_alloy" } ],
+        "foods": [ { "item": "minecraft:andesite" }, { "item": "create:andesite_alloy" }, { "item": "create:shaft" }, { "item": "create:cogwheel" } ],
         "favorite_food": { "item": "create:andesite_alloy" },
+        "traits": [ "moody", "picky" ],
         "ftb_quests_completion_id": "4E69B32B4FB927FC",
         "slime_fusion_tier": "3"
     },
@@ -459,6 +469,7 @@ for all server scripts to use without being re-read.
         "diet": "diet.splendid_slimes.metallic",
         "foods": [ { "tag": "forge:raw_materials" } ],
         "favorite_food": { "item": "galosphere:raw_silver" },
+        "traits": [ "largoless", "pompous" ],
         "ftb_quests_completion_id": "05FE873E813664F3",
         "slime_fusion_tier": "3"
     },
@@ -513,6 +524,8 @@ for all server scripts to use without being re-read.
         "hat_y_offset": -0.55,
         "diet": "diet.splendid_slimes.nuclear",
         "foods": [ { "item": "alexscaves:uranium_rod" } ],
+        "traits": [ "nuclear", "moody", "diverse", "friendly" ],
+        "negative_emit_effects": [ { "effect": "alexscaves:irradiated", "duration": 300, "amplifier": 4 } ],
         "ftb_quests_completion_id": "7E5A4ACA36E06A22",
         "slime_fusion_tier": "5"
     },
@@ -529,6 +542,7 @@ for all server scripts to use without being re-read.
             { "tag": "forge:raw_fishes" }
         ],
         "favorite_food": { "item": "minecraft:pufferfish" },
+        "traits": [ "aquatic", "moody" ],
         "ftb_quests_completion_id": "0319A496D4974231",
         "slime_fusion_tier": "1"
     },
@@ -540,11 +554,7 @@ for all server scripts to use without being re-read.
         "hat_y_offset": -0.5,
         "diet": "diet.splendid_slimes.orby",
         "foods": [ { "tag": "splendid_slimes:animal_spawn_eggs" } ],
-        "traits": [
-            "defiant",
-            "handy",
-            "inverse"
-        ],
+        "traits": [ "defiant", "handy", "inverse" ],
         "entities": [
             "minecraft:chicken",
             "minecraft:cow",
@@ -705,6 +715,8 @@ for all server scripts to use without being re-read.
         "diet": "diet.splendid_slimes.sculk",
         "foods": [ { "item": "create:experience_nugget" } ],
         "favorite_food": { "item": "create:experience_nugget" },
+        "traits": [ "feral", "dominant" ],
+        "negative_emit_effects": [ { "effect": "minecraft:darkness", "duration": 100, "amplifier": 0 } ],
         "ftb_quests_completion_id": "63A1286AF1A93756",
         "slime_fusion_tier": "2"
     },
@@ -721,7 +733,7 @@ for all server scripts to use without being re-read.
             { "item": "architects_palette:choral_end_stone_bricks" }
         ],
         "favorite_food": { "item": "minecraft:chorus_flower" },
-        "traits": [ "foodporting" ],
+        "traits": [ "foodporting", "picky", "putrid", "largoless" ],
         "emit_effect_particle": "minecraft:end_rod",
         "negative_emit_effects": [ { "effect": "minecraft:levitation", "duration": 120, "amplifier": 0 } ],
         "ftb_quests_completion_id": "67193DFECF2CC18E",
@@ -742,6 +754,7 @@ for all server scripts to use without being re-read.
             { "tag": "forge:raw_meat" }
         ],
         "favorite_food": { "item": "minecraft:blue_orchid" },
+        "traits": [ "largoless" ],
         "ftb_quests_completion_id": "57C0B3292BFDF2AB",
         "slime_fusion_tier": "0"
     },
@@ -786,6 +799,7 @@ for all server scripts to use without being re-read.
         "foods": [ { "tag": "forge:raw_meat" }, { "tag": "kubejs:small_animals" } ],
         "entities": [ "minecraft:rabbit", "minecraft:chicken" ],
         "favorite_entity": "minecraft:rabbit",
+        "traits": [ "friendly" ],
         "ftb_quests_completion_id": "4F8209100D13F58D",
         "slime_fusion_tier": "0"
     },
