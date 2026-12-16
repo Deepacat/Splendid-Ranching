@@ -11,14 +11,17 @@
             "id": "361ec25486e279cb",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "Slime ideas.md",
-                "mode": "source",
-                "source": false
+                "file": "Original pack concepts archive.canvas",
+                "viewState": {
+                  "x": -169.5,
+                  "y": -70,
+                  "zoom": -0.39114687907082263
+                }
               },
-              "icon": "lucide-file",
-              "title": "Slime ideas"
+              "icon": "lucide-layout-dashboard",
+              "title": "Original pack concepts archive"
             }
           }
         ]
@@ -41,7 +44,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -171,10 +176,11 @@
   },
   "active": "361ec25486e279cb",
   "lastOpenFiles": [
-    "Modpack premise.md",
-    "Biomes.md",
-    "Slime Encyclopedia.md",
     "Slime ideas.md",
+    "Original pack concepts archive.canvas",
+    "Original biome concepts.md",
+    "Modpack original premise.md",
+    "Slime Encyclopedia.md",
     "Welcome.md"
   ]
 }
