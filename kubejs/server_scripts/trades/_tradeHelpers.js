@@ -97,7 +97,7 @@ function addTrades(e, shopData) {
     // (function () {
     //     console.log(`Creating "[Shop:${shopData.shop_id}]" with ${shopData?.trades?.length || 0} trades.`)
     //     console.log(shopData)
-    //     JsonIO.write(`kubejs/modpackData/test${shopData.shop_id}.json`, shopData)
+    //     JsonIO.write(`kubejs/generatedPackData/test${shopData.shop_id}.json`, shopData)
     // })()
 
     // Log warning if missing language entry in english lang file

@@ -163,7 +163,7 @@ function marketUpdates(server) {
     }
 
     writeAndBackupJson( // Create a backup of the old data before saving the market updates
-        "kubejs/modpackData/autoMarketValueDataBackup",
+        "kubejs/generatedPackData/autoMarketValueDataBackup",
         nbtToObject(Utils.server.persistentData['slime_value_data']),
         5
     )
@@ -192,7 +192,7 @@ function marketUpdates(server) {
 // Only ran on initial server start or by debug command
 function checkAndUpdateSlimeValues() {
     writeAndBackupJson(
-        "kubejs/modpackData/updateValueDataBackup",
+        "kubejs/generatedPackData/updateValueDataBackup",
         nbtToObject(Utils.server.persistentData['slime_value_data']),
         5
     )

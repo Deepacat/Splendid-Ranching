@@ -9,4 +9,4 @@ this function will create backups of filename-bak1.json to filename-bak5.json
 
 I use this to create backups in case of faulty value data updating, 
 to read about the issue and revert using command "/splendidranching loadPlortValueDataFile".
-E.g. /splendidranching loadPlortValueDataFile "kubejs/server_scripts/modpackData/updateValueDataBackup-bak1.json"
+E.g. /splendidranching loadPlortValueDataFile "kubejs/server_scripts/generatedPackData/updateValueDataBackup-bak1.json"
