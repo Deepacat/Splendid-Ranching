@@ -1,6 +1,6 @@
 /**
  * Gets every completed slime quest of a player
- * 
+ *
  * Used by "discordPresenceServer.js" to show a players slime collection on their status
  * @param {Internal.SimplePlayerEventJS} player
  */

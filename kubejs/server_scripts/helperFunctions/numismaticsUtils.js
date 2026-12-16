@@ -13,9 +13,9 @@ function getAccountOfCardItem(itemStack) {
 
 /**
  * Returns the bank account for the given player.
- * 
+ *
  * If the player has a bank card equipped, it will instead get that account.
- * 
+ *
  * ONLY works for online players.
  * @param {Internal.Player} player - A players reference
  * @returns {Internal.BankAccount}

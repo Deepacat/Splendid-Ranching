@@ -1,8 +1,8 @@
 /**
  * Converts an NBT CompoundTag or any other type of Tag NBT java class into a returned JS object.
- * 
+ *
  * There is probably a much much better way to do this (I've seen one on 1.21 at least!)
- * @param {*} tag 
+ * @param {*} tag
  * @returns {Object}
  */
 function nbtToObject(tag) {

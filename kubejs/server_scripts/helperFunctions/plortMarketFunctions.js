@@ -27,9 +27,9 @@ function announceDaily(prefix, target) {
 
 /**
  * The main function to call to run daily updates.
- * 
+ *
  * Will reset plorts sold that day, update the market based on existing data, decide new hot deals, and make announcements
- * 
+ *
  * Should be ran once per day, and on first server load.
  * @param {Internal.MinecraftServer} server
  */
@@ -86,7 +86,7 @@ function calculateVolumeModifier(plortData) {
 
 /**
  * Runs specifically the markets daily updates.
- * 
+ *
  * When ran it will get all the existing plort market data, all of the current days data, then randomize/modify it to new results.
  * @param {Internal.MinecraftServer} server
  * @returns {(string | any[])[]} - Returns an array of strings to announce as text to the servers chat
@@ -197,7 +197,7 @@ function marketUpdates(server) {
 
 /**
  * Update server values from file, used for update compatibility
- * 
+ *
  * Only ran on initial server start or by debug command
  */
 function checkAndUpdateSlimeValues() {
