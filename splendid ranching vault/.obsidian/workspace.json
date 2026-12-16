@@ -11,17 +11,14 @@
             "id": "361ec25486e279cb",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Original pack concepts archive.canvas",
-                "viewState": {
-                  "x": -169.5,
-                  "y": -70,
-                  "zoom": -0.39114687907082263
-                }
+                "file": "Slime ideas & unique properties.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Original pack concepts archive"
+              "icon": "lucide-file",
+              "title": "Slime ideas & unique properties"
             }
           }
         ]
@@ -176,8 +173,9 @@
   },
   "active": "361ec25486e279cb",
   "lastOpenFiles": [
-    "Slime ideas.md",
     "Original pack concepts archive.canvas",
+    "Slime ideas & unique properties.md",
+    "Slime ideas.md",
     "Original biome concepts.md",
     "Modpack original premise.md",
     "Slime Encyclopedia.md",
