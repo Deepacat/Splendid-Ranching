@@ -108,15 +108,7 @@
         "maxVolume": 180,
         "slimeDupeCost": 4
     },
-    // alex
-    "abyssal": {
-        "baseValue": 10,
-        "currentValue": 10,
-        "priceRange": [ 5, 15 ],
-        "currentVolume": 12,
-        "maxVolume": 280,
-        "slimeDupeCost": 8
-    },
+    // alex slimes tier
     "candy": {
         "baseValue": 10,
         "currentValue": 10,
@@ -352,6 +344,14 @@
         "slimeDupeCost": 16
     },
     // t3
+    "abyssal": {
+        "baseValue": 10,
+        "currentValue": 10,
+        "priceRange": [ 5, 15 ],
+        "currentVolume": 12,
+        "maxVolume": 280,
+        "slimeDupeCost": 8
+    },
     "shulking": {
         "baseValue": 30,
         "currentValue": 30,
@@ -441,6 +441,7 @@
         "maxVolume": 100,
         "slimeDupeCost": 64
     },
+    // t5
     "quantum": {
         "baseValue": 80,
         "currentValue": 80,
