@@ -33,6 +33,7 @@
 /hs_err*
 /data/
 /.mixin.out/
+/bivrik/
 
 # Pakku
 /build/
