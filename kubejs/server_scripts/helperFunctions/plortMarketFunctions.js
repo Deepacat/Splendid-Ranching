@@ -25,8 +25,12 @@ function announceDaily(prefix, target) {
     target.tell(`§d§n                                                       \n`) // thicc line
 }
 
-// main daily updates function to run
 /**
+ * The main function to call to run daily updates.
+ * 
+ * Will reset plorts sold that day, update the market based on existing data, decide new hot deals, and make announcements
+ * 
+ * Should be ran once per day, and on first server load.
  * @param {Internal.MinecraftServer} server
  */
 function dailyUpdates(server) {
@@ -80,9 +84,12 @@ function calculateVolumeModifier(plortData) {
     return volumeModifier
 }
 
-// mostly ai generated but very manually edited price adjustment slop
 /**
+ * Runs specifically the markets daily updates.
+ * 
+ * When ran it will get all the existing plort market data, all of the current days data, then randomize/modify it to new results.
  * @param {Internal.MinecraftServer} server
+ * @returns {(string | any[])[]} - Returns an array of strings to announce as text to the servers chat
  */
 function marketUpdates(server) {
     let slimeValueData = server.persistentData['slime_value_data']
@@ -163,7 +170,7 @@ function marketUpdates(server) {
     }
 
     writeAndBackupJson( // Create a backup of the old data before saving the market updates
-        "kubejs/generatedPackData/autoMarketValueDataBackup",
+        "kubejs/packDataBackups/autoMarketValueDataBackup",
         nbtToObject(Utils.server.persistentData['slime_value_data']),
         5
     )
@@ -188,11 +195,14 @@ function marketUpdates(server) {
     return announceTextArray
 }
 
-// Update server values from file, used for update compatibility
-// Only ran on initial server start or by debug command
+/**
+ * Update server values from file, used for update compatibility
+ * 
+ * Only ran on initial server start or by debug command
+ */
 function checkAndUpdateSlimeValues() {
     writeAndBackupJson(
-        "kubejs/generatedPackData/updateValueDataBackup",
+        "kubejs/packDataBackups/updateValueDataBackup",
         nbtToObject(Utils.server.persistentData['slime_value_data']),
         5
     )
@@ -235,109 +245,4 @@ function checkAndUpdateSlimeValues() {
         }
     }
     Utils.server.persistentData['slime_value_data'] = newValueData
-}
-
-/**
- * @param {Internal.SimplePlayerEventJS} player
- */
-function getSlimeCollectionData(player) {
-    let collectedSlimes = []
-    for (let [slime, slimeData] of Object.entries(slimeBaseDefinitions)) {
-        let questId = slimeData.ftb_quests_completion_id
-
-        let questObj = FTBQuests.getObject(player.level, questId)
-        if (!questObj) { continue }
-
-        let isCompleted = FTBQuests.getData(player).isCompleted(questObj)
-        if (isCompleted) { collectedSlimes.push(slime) }
-    }
-
-    return {
-        collectedSlimeList: collectedSlimes,
-        collectedTotal: collectedSlimes.length,
-        allTotal: Object.keys(slimeBaseDefinitions).length
-    }
-}
-
-// Gets the numismatics account data of a numismatics bank card itemstack
-/**
- * @param {Internal.ItemStack} itemStack
- */
-function getAccountOfCardItem(itemStack) {
-    if (!itemStack.nbt || itemStack.nbt['AccountID'] == null) return
-
-    let accountUUID = $NbtUtils.loadUUID(itemStack.nbt['AccountID'])
-    let account = global.GLOBAL_BANK.getAccount(accountUUID)
-    return account
-}
-// Function to get player numismatics account, and also check if they have a bank card equipped to use that account instead
-// Only works for online players
-function getNumismaticAccount(player) {
-    let account = global.GLOBAL_BANK["getAccount(net.minecraft.world.entity.player.Player)"](player)
-    $CuriosApi.getCuriosInventory(player).ifPresent(inventory => {
-        for (let curio of inventory.getEquippedCurios().allItems) {
-            if (new RegExp(/numismatics:.*card$/).test(curio.id)) {
-                account = getAccountOfCardItem(curio)
-                break
-            }
-        }
-    })
-    return account
-}
-
-// Converts java compoungTag into a JS Object for use getting data from persistentData
-// ai generated deepa is liable kill me
-function nbtToObject(tag) {
-    if (tag === null || tag === undefined) return null
-
-    const id = tag.getId()  // numeric NBT type ID
-
-    // CompoundTag (id 10)
-    if (id === 10) {
-        const obj = {}
-        for (let key of tag.getAllKeys()) {
-            obj[key] = nbtToObject(tag.get(key))
-        }
-        return obj
-    }
-
-    // ListTag (id 9)
-    if (id === 9) {
-        const arr = []
-        for (let i = 0; i < tag.size(); i++) {
-            arr.push(nbtToObject(tag.get(i)))
-        }
-        return arr
-    }
-
-    // Numeric tags (1=Byte,2=Short,3=Int,4=Long,5=Float,6=Double)
-    if ([1, 2, 3, 4, 5, 6].includes(id)) {
-        return tag.getAsNumber()
-    }
-
-    // String (id 8)
-    if (id === 8) return tag.getAsString()
-
-    // ByteArray (id 7), IntArray (11), LongArray (12)
-    if (id === 7) return tag.getAsByteArray()
-    if (id === 11) return tag.getAsIntArray()
-    if (id === 12) return tag.getAsLongArray()
-
-    return tag.toString()
-}
-
-// create backups files 1-x, overwrite first one and copy rest
-function writeAndBackupJson(filePath, writeData, maxBackups) {
-    let existingCount = 0
-    for (let i = 1; i <= maxBackups; i++) {
-        if (JsonIO.read(`${filePath}-bak${i}.json`) != null) {
-            existingCount = i
-        }
-    }
-    for (let i = existingCount; i >= 1; i--) {
-        if (i === maxBackups) { continue }
-        JsonIO.write(`${filePath}-bak${i + 1}.json`, JsonIO.read(`${filePath}-bak${i}.json`))
-    }
-    console.log(`backing up ${filePath} to ${filePath}-bak1.json`)
-    JsonIO.write(`${filePath}-bak1.json`, writeData)
 }

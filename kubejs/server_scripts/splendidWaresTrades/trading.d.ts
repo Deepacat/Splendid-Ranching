@@ -1,4 +1,5 @@
 /// <reference types="kubejs" />
+// This file is for giving typescript auto-completions to the addTrades function used for shop scripts
 // somewhat ai sloperated completion data and should be corrected if anything is wrong :D lmk! -deepacat
 // https://github.com/Chakyl/society-trading/wiki/Tutorial:-Creating-and-Using-Shops
 

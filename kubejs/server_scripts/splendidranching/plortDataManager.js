@@ -1,5 +1,5 @@
 // priority: 999
-// Happens after globalServer
+// Runs after globalServer
 
 // On world load, set servers slime value data if not set yet in the world
 ServerEvents.loaded(e => {
@@ -16,6 +16,25 @@ ServerEvents.loaded(e => {
     }
     // Update servers slime market values from file, if any edits were made
     checkAndUpdateSlimeValues()
+})
+
+// Checking if daily updates (Like market updates) should run every second
+ServerEvents.tick(e => {
+    if (Utils.server.tickCount % 20 != 0) { return } // update once a second
+    let dayTime = e.server.getLevel('minecraft:overworld').dayTime()
+    let morningModulo = dayTime % 24000 // "6 am" every minecraft day
+
+    if (!(morningModulo >= 0 && morningModulo < 20)) { return }
+
+    dailyUpdates(e.server) // run daily updates for market
+})
+
+// re-announce the daily text stored in the server to the player when logging in
+PlayerEvents.loggedIn(e => {
+    let welcome = e.player.stats.playTime < 100
+        ? `Welcome`
+        : `Welcome Back`
+    announceDaily(`§6${welcome}§r, Rancher!\n`, e.player)
 })
 
 // send data to clients for tooltip information
@@ -36,26 +55,7 @@ PlayerEvents.tick(e => {
     }
 })
 
-// re-announce the daily text stored in the server to the player when logging in
-PlayerEvents.loggedIn(e => {
-    let welcome = e.player.stats.playTime < 100
-        ? `Welcome`
-        : `Welcome Back`
-    announceDaily(`§6${welcome}§r, Rancher!\n`, e.player)
-})
-
 // Send slime value data to clients that request it
 NetworkEvents.dataReceived('kubejs:slime_value_data_client_request', e => {
     e.player.sendData('kubejs:slime_value_data', e.server.persistentData['slime_value_data'])
-})
-
-// Checking if daily updates should run
-ServerEvents.tick(e => {
-    if (Utils.server.tickCount % 20 != 0) { return } // update once a second
-    let dayTime = e.server.getLevel('minecraft:overworld').dayTime()
-    let morningModulo = dayTime % 24000 // "6 am" every minecraft day
-
-    if (!(morningModulo >= 0 && morningModulo < 20)) { return }
-
-    dailyUpdates(e.server) // run daily updates
 })

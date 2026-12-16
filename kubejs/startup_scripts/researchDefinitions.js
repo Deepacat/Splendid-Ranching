@@ -1,15 +1,15 @@
 // priority: 1000
 
 // Global variable for storing researches aka recipe stages
-// Should be accessible to server and clients
-
-/* stage_id: {
-    name: stageDisplayName, // Used for tooltips, should probably match the research quest name
-    ingredients: itemids[] // All the items that are recipe gated behind this stage (ONLY VANILLA RECIPE TYPES)
-} */
+// Should be accessible to server and clients (Potentially this should be moved to some json file rather than global var in startup?)
 
 // PLEEEEEEEEEASE DON'T MAKE DUPLICATE ITEMS IN STAGES THANK YOU. (WILL BREAK EVERYTHING I THINK)
 global.researchStages = {
+    // "stage_id": {
+    //     "name": "Gamestage Display Name", // Used for tooltips, should probably match the research quests name
+    //     "ingredients": itemids[] // All the items that are recipe gated behind this stage (ONLY VANILLA RECIPE TYPES)
+    // }
+
     // create
     "create_basic": {
         "name": "Basic Mechanical Components",

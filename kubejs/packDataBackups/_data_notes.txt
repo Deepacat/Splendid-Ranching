@@ -3,10 +3,10 @@ Rather than ignoring adding it to overrides since its empty!
 
 Although I might as well explain the directory
 
-Backups are made using the "writeAndBackupJson" function within server_scripts/slimes/functions.js
+Backups are made using the "writeAndBackupJson" function within server_scripts/splendidranching/functions.js
 
 this function will create backups of filename-bak1.json to filename-bak5.json
 
 I use this to create backups in case of faulty value data updating, 
 to read about the issue and revert using command "/splendidranching loadPlortValueDataFile".
-E.g. /splendidranching loadPlortValueDataFile "kubejs/server_scripts/generatedPackData/updateValueDataBackup-bak1.json"
+E.g. /splendidranching loadPlortValueDataFile "kubejs/server_scripts/packDataBackups/updateValueDataBackup-bak1.json"

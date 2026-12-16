@@ -1,5 +1,5 @@
-// Whenever a slime dies (loses a size or converts to tarr) apply weakness to nearby tarrs
-// to prevent quickly spreading throughout a base
+// Whenever a slime dies (loses a size or converts to tarr) apply weakness to nearby tarrs,
+// to prevent quickly them from spreading throughout an entire base and killing all of the slimes.
 EntityEvents.death("splendid_slimes:splendid_slime", e => {
     const X = e.entity.pos.x()
     const Y = e.entity.pos.y()

@@ -12,22 +12,24 @@ function coinsFromValueCommand(ctx, Commands, Arguments) {
         player.tell(`${coin.count}x ${Item.of(coin.id).hoverName.string}`)
     }
 }
+
 // Reset plort value data to the base definitions (defined on server load, not always current file)
 function resetPlortValueDataCommand(ctx, Commands, Arguments) {
     writeAndBackupJson(
-        "kubejs/generatedPackData/resetValueDataBackup",
+        "kubejs/packDataBackups/resetValueDataBackup",
         nbtToObject(Utils.server.persistentData['slime_value_data']),
         5
     )
-    ctx.source.player.tell(`§cSaved a backup to /minecraft/kubejs/generatedPackData/`)
+    ctx.source.player.tell(`§cSaved a backup to /minecraft/kubejs/packDataBackups/`)
     Utils.server.persistentData['slime_value_data'] = slimeBaseValues
     Utils.server.persistentData['daily_sold_plorts'] = {}
     Utils.server.persistentData['daily_sold_total'] = 0
     ctx.source.player.tell(`§dSlime value data and daily sold plort data reset to defaults!`)
 }
+
 // Update plort value data by hand from command, otherwise only runs on server load
 function updatePlortValueDataCommand(ctx, Commands, Arguments) {
-    ctx.source.player.tell(`§cSaved a backup to /minecraft/kubejs/generatedPackData/`)
+    ctx.source.player.tell(`§cSaved a backup to /minecraft/kubejs/packDataBackups/`)
     checkAndUpdateSlimeValues()
     ctx.source.player.tell(`§dSlime value data updated!`)
 }
@@ -40,9 +42,9 @@ function loadPlortValueDataFile(ctx, Commands, Arguments, filenamepath) {
         ctx.source.player.tell(`§cSearched: /.minecraft/${filenamepath}`)
         return
     }
-    ctx.source.player.tell(`§cSaved a backup to /minecraft/kubejs/generatedPackData/`)
+    ctx.source.player.tell(`§cSaved a backup to /minecraft/kubejs/packDataBackups/`)
     writeAndBackupJson(
-        "kubejs/generatedPackData/loadValueDataBackup",
+        "kubejs/packDataBackups/loadValueDataBackup",
         nbtToObject(Utils.server.persistentData['slime_value_data']),
         5
     )

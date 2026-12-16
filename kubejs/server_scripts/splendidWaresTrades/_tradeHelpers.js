@@ -1,3 +1,7 @@
+// Main script with the function used to generate trades
+// For changing/adding/removing trades per category, see other files that use this function.
+
+// (Wiki page on data formatting for reference)
 // https://github.com/Chakyl/society-trading/wiki/Tutorial:-Creating-and-Using-Shops
 
 /**
@@ -97,7 +101,7 @@ function addTrades(e, shopData) {
     // (function () {
     //     console.log(`Creating "[Shop:${shopData.shop_id}]" with ${shopData?.trades?.length || 0} trades.`)
     //     console.log(shopData)
-    //     JsonIO.write(`kubejs/generatedPackData/test${shopData.shop_id}.json`, shopData)
+    //     JsonIO.write(`kubejs/packDataBackups/test${shopData.shop_id}.json`, shopData)
     // })()
 
     // Log warning if missing language entry in english lang file
@@ -160,6 +164,7 @@ function toSnbt(obj) {
     return '""' // fallback
 }
 
+// prefab nbt builder for use in adding blueprints to trades
 function prefabNBT(blueprintId, itemName, usesAmount) {
     return {
         "nome": blueprintId,

@@ -4,7 +4,7 @@
 const USER_SETTINGS = {
     appId: '1487269951512248350',
     activityName: 'Splendid Ranching',
-    packVersion: JsonIO.read('kubejs/splendidRanchingData.json')['version'],
+    packVersion: JsonIO.read('kubejs/splendidRanchingData.json')?.version || "VERSION NOT FOUND PLEASE FIX ME",
     imageKeys: {
         large: 'menu',
         small: 'curseforgeicon'
@@ -132,10 +132,10 @@ function translateResourceId(prefix, resourceId, fallbackLabel) {
 
 function hasRPCStats() {
     return PRESENCE_OPTIONS.useServerRPCStats
-    && RPC_STATE.balance != null
-    && RPC_STATE.day != null
-    && RPC_STATE.slimesCollected != null
-    && RPC_STATE.slimesTotal != null
+        && RPC_STATE.balance != null
+        && RPC_STATE.day != null
+        && RPC_STATE.slimesCollected != null
+        && RPC_STATE.slimesTotal != null
 }
 
 if (PRESENCE_OPTIONS.useServerRPCStats) {

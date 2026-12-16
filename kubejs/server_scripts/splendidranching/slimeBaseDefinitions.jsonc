@@ -1,6 +1,6 @@
 /*
 The main slime definitions file, every entry in this list is added to data within
-`server_scripts/slimes/slimeDataGeneration.js`
+`server_scripts/splendidranching/slimeDataGeneration.js`
 
 To add, remove, or modify slimes this file should be edited.
 Manages: Name, trait, color, diet, and more.

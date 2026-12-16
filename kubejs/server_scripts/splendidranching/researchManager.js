@@ -1,4 +1,5 @@
-// definitions in startup
+// Researches are defined in startup scripts in "researchDefinitions.js"
+
 ServerEvents.recipes(e => {
     // loop over recipe stages data
     for (let [stageId, stageObj] of Object.entries(global.researchStages)) {
@@ -11,7 +12,7 @@ ServerEvents.recipes(e => {
 })
 
 ServerEvents.tags('item', e => {
-    // Research stage related tags
+    // Research/gamestage related tags required for their researches
     tagRegex(e, 'kubejs:apothecaries', /botania:apothecary_/)
     e.add('kubejs:extra_gauges', '@extra_gauges')
     e.add('kubejs:fluid_logistics', '@create_factory_logistics')

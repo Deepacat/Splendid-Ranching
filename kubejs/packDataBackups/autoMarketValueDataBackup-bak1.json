@@ -1,0 +1,1142 @@
+{
+	"slimy": {
+		"baseValue": 10,
+		"currentValue": 9,
+		"priceRange": [
+			5.0,
+			15.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 200,
+		"slimeDupeCost": 4,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.1781220585033558,
+			"volumeModifier": 0.9859375,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -10
+	},
+	"puddle": {
+		"baseValue": 10,
+		"currentValue": 7,
+		"priceRange": [
+			5.0,
+			15.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 220,
+		"slimeDupeCost": 4,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.007131847151712,
+			"volumeModifier": 0.9872159090909091,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -30
+	},
+	"rocky": {
+		"baseValue": 10,
+		"currentValue": 6,
+		"priceRange": [
+			5.0,
+			15.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 220,
+		"slimeDupeCost": 4,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.7995825538114105,
+			"volumeModifier": 0.9872159090909091,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -40
+	},
+	"monster": {
+		"baseValue": 10,
+		"currentValue": 8,
+		"priceRange": [
+			5.0,
+			15.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 220,
+		"slimeDupeCost": 4,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.026877026774584,
+			"volumeModifier": 0.9872159090909091,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -20
+	},
+	"orby": {
+		"baseValue": 10,
+		"currentValue": 7,
+		"priceRange": [
+			5.0,
+			15.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 180,
+		"slimeDupeCost": 4,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.9733384278466255,
+			"volumeModifier": 0.984375,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -30
+	},
+	"tabby": {
+		"baseValue": 10,
+		"currentValue": 6,
+		"priceRange": [
+			5.0,
+			15.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 220,
+		"slimeDupeCost": 4,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.8254877027409855,
+			"volumeModifier": 0.9872159090909091,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -40
+	},
+	"sweet": {
+		"baseValue": 10,
+		"currentValue": 5,
+		"priceRange": [
+			5.0,
+			15.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 220,
+		"slimeDupeCost": 4,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.7015174702314564,
+			"volumeModifier": 0.9872159090909091,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -50
+	},
+	"lush": {
+		"baseValue": 10,
+		"currentValue": 9,
+		"priceRange": [
+			5.0,
+			15.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 160,
+		"slimeDupeCost": 4,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.2556216345646003,
+			"volumeModifier": 0.982421875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -10
+	},
+	"dusty": {
+		"baseValue": 10,
+		"currentValue": 6,
+		"priceRange": [
+			5.0,
+			15.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 220,
+		"slimeDupeCost": 4,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.7645220379952806,
+			"volumeModifier": 0.9872159090909091,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -40
+	},
+	"crystal": {
+		"baseValue": 10,
+		"currentValue": 9,
+		"priceRange": [
+			5.0,
+			15.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 4,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.2095597601831676,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -10
+	},
+	"sandy": {
+		"baseValue": 10,
+		"currentValue": 6,
+		"priceRange": [
+			5.0,
+			15.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 200,
+		"slimeDupeCost": 4,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.8820901064029544,
+			"volumeModifier": 0.9859375,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -40
+	},
+	"fire": {
+		"baseValue": 10,
+		"currentValue": 5,
+		"priceRange": [
+			5.0,
+			15.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 180,
+		"slimeDupeCost": 4,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.7472965450707938,
+			"volumeModifier": 0.984375,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -50
+	},
+	"alien": {
+		"baseValue": 10,
+		"currentValue": 9,
+		"priceRange": [
+			5.0,
+			15.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 180,
+		"slimeDupeCost": 4,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.215115837923036,
+			"volumeModifier": 0.984375,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -10
+	},
+	"candy": {
+		"baseValue": 10,
+		"currentValue": 20,
+		"priceRange": [
+			5.0,
+			15.0
+		],
+		"currentVolume": 6.75,
+		"maxVolume": 240,
+		"slimeDupeCost": 8,
+		"isHot": 1,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.2550772206959164,
+			"volumeModifier": 0.9859375,
+			"bonusMultiplier": 2.2154481423855237
+		},
+		"flucPercent": -26,
+		"multPercent": 100
+	},
+	"rad": {
+		"baseValue": 10,
+		"currentValue": 8,
+		"priceRange": [
+			5.0,
+			15.0
+		],
+		"currentVolume": 6.75,
+		"maxVolume": 200,
+		"slimeDupeCost": 8,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.1527429147123316,
+			"volumeModifier": 0.983125,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -20
+	},
+	"forlorn": {
+		"baseValue": 10,
+		"currentValue": 6,
+		"priceRange": [
+			5.0,
+			15.0
+		],
+		"currentVolume": 6.75,
+		"maxVolume": 240,
+		"slimeDupeCost": 8,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.8001531330445556,
+			"volumeModifier": 0.9859375,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -40
+	},
+	"jurassic": {
+		"baseValue": 10,
+		"currentValue": 7,
+		"priceRange": [
+			5.0,
+			15.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 240,
+		"slimeDupeCost": 8,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.9151098512973601,
+			"volumeModifier": 0.98828125,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -30
+	},
+	"neodymium": {
+		"baseValue": 10,
+		"currentValue": 5,
+		"priceRange": [
+			5.0,
+			15.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 240,
+		"slimeDupeCost": 8,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.744953513114543,
+			"volumeModifier": 0.98828125,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -50
+	},
+	"bony": {
+		"baseValue": 15,
+		"currentValue": 8,
+		"priceRange": [
+			8.0,
+			22.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 8,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.728104159371717,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -47
+	},
+	"rotting": {
+		"baseValue": 15,
+		"currentValue": 8,
+		"priceRange": [
+			8.0,
+			22.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 8,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.7413721992383355,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -47
+	},
+	"all_seeing": {
+		"baseValue": 15,
+		"currentValue": 13,
+		"priceRange": [
+			8.0,
+			22.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 8,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.1932106795184716,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -13
+	},
+	"blazing": {
+		"baseValue": 15,
+		"currentValue": 8,
+		"priceRange": [
+			8.0,
+			22.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 220,
+		"slimeDupeCost": 8,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.7290359303850864,
+			"volumeModifier": 0.9872159090909091,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -47
+	},
+	"prisma": {
+		"baseValue": 15,
+		"currentValue": 12,
+		"priceRange": [
+			8.0,
+			22.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 8,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.0620579523006084,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -20
+	},
+	"bitwise": {
+		"baseValue": 15,
+		"currentValue": 14,
+		"priceRange": [
+			8.0,
+			22.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 8,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.2926077801971985,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -7
+	},
+	"boomcat": {
+		"baseValue": 15,
+		"currentValue": 14,
+		"priceRange": [
+			8.0,
+			22.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 8,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.2241142256613693,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -7
+	},
+	"fungus": {
+		"baseValue": 15,
+		"currentValue": 9,
+		"priceRange": [
+			8.0,
+			22.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 8,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.806190251435151,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -40
+	},
+	"ocean": {
+		"baseValue": 15,
+		"currentValue": 12,
+		"priceRange": [
+			8.0,
+			22.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 8,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.0913450140337826,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -20
+	},
+	"stony": {
+		"baseValue": 15,
+		"currentValue": 10,
+		"priceRange": [
+			8.0,
+			22.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 8,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.9369033576279256,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -33
+	},
+	"tree": {
+		"baseValue": 15,
+		"currentValue": 14,
+		"priceRange": [
+			8.0,
+			22.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 8,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.2904947121978474,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -7
+	},
+	"phantom": {
+		"baseValue": 15,
+		"currentValue": 8,
+		"priceRange": [
+			8.0,
+			22.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 8,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.7224591529398869,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -47
+	},
+	"ender": {
+		"baseValue": 20,
+		"currentValue": 13,
+		"priceRange": [
+			10.0,
+			30.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 16,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.8619865830903864,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -35
+	},
+	"luminous": {
+		"baseValue": 20,
+		"currentValue": 15,
+		"priceRange": [
+			10.0,
+			30.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 16,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.043311834708684,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -25
+	},
+	"magma": {
+		"baseValue": 20,
+		"currentValue": 16,
+		"priceRange": [
+			10.0,
+			30.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 16,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.109250225844141,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -20
+	},
+	"charred": {
+		"baseValue": 20,
+		"currentValue": 15,
+		"priceRange": [
+			10.0,
+			30.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 16,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.0400738666103964,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -25
+	},
+	"weeping": {
+		"baseValue": 20,
+		"currentValue": 15,
+		"priceRange": [
+			10.0,
+			30.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 16,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.9879174874920045,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -25
+	},
+	"crimson": {
+		"baseValue": 20,
+		"currentValue": 17,
+		"priceRange": [
+			10.0,
+			30.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 16,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.1366255270531913,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -15
+	},
+	"warped": {
+		"baseValue": 20,
+		"currentValue": 14,
+		"priceRange": [
+			10.0,
+			30.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 16,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.9744888655012947,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -30
+	},
+	"geode": {
+		"baseValue": 20,
+		"currentValue": 15,
+		"priceRange": [
+			10.0,
+			30.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 16,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.0083578997507763,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -25
+	},
+	"gem": {
+		"baseValue": 20,
+		"currentValue": 17,
+		"priceRange": [
+			10.0,
+			30.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 16,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.1218482002858945,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -15
+	},
+	"dark": {
+		"baseValue": 20,
+		"currentValue": 17,
+		"priceRange": [
+			10.0,
+			30.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 16,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.157299943708766,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -15
+	},
+	"sculk": {
+		"baseValue": 20,
+		"currentValue": 17,
+		"priceRange": [
+			10.0,
+			30.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 16,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.1668547698512473,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -15
+	},
+	"magnetic": {
+		"baseValue": 20,
+		"currentValue": 15,
+		"priceRange": [
+			10.0,
+			30.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 250,
+		"slimeDupeCost": 16,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.0298873383501257,
+			"volumeModifier": 0.98875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -25
+	},
+	"abyssal": {
+		"baseValue": 10,
+		"currentValue": 9,
+		"priceRange": [
+			5.0,
+			15.0
+		],
+		"currentVolume": 6.75,
+		"maxVolume": 280,
+		"slimeDupeCost": 8,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.1850050920281048,
+			"volumeModifier": 0.9879464285714286,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -10
+	},
+	"shulking": {
+		"baseValue": 30,
+		"currentValue": 16,
+		"priceRange": [
+			20.0,
+			50.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 150,
+		"slimeDupeCost": 32,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.7316091286421047,
+			"volumeModifier": 0.98125,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -47
+	},
+	"metallic": {
+		"baseValue": 30,
+		"currentValue": 23,
+		"priceRange": [
+			20.0,
+			50.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 150,
+		"slimeDupeCost": 32,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.0300421218972349,
+			"volumeModifier": 0.98125,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -23
+	},
+	"minty": {
+		"baseValue": 30,
+		"currentValue": 17,
+		"priceRange": [
+			20.0,
+			50.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 150,
+		"slimeDupeCost": 32,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.7828635868021782,
+			"volumeModifier": 0.98125,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -43
+	},
+	"jewel": {
+		"baseValue": 30,
+		"currentValue": 22,
+		"priceRange": [
+			20.0,
+			50.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 150,
+		"slimeDupeCost": 32,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.0029838528189354,
+			"volumeModifier": 0.98125,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -27
+	},
+	"infernal": {
+		"baseValue": 30,
+		"currentValue": 25,
+		"priceRange": [
+			20.0,
+			50.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 150,
+		"slimeDupeCost": 32,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.1335939197684524,
+			"volumeModifier": 0.98125,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -17
+	},
+	"mechanical": {
+		"baseValue": 30,
+		"currentValue": 24,
+		"priceRange": [
+			20.0,
+			50.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 150,
+		"slimeDupeCost": 32,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.0753065725714097,
+			"volumeModifier": 0.98125,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -20
+	},
+	"tendril": {
+		"baseValue": 30,
+		"currentValue": 25,
+		"priceRange": [
+			20.0,
+			50.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 150,
+		"slimeDupeCost": 32,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.1565527665984816,
+			"volumeModifier": 0.98125,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -17
+	},
+	"radiant": {
+		"baseValue": 30,
+		"currentValue": 34,
+		"priceRange": [
+			20.0,
+			50.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 150,
+		"slimeDupeCost": 32,
+		"isHot": 1,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.7642872377307078,
+			"volumeModifier": 0.98125,
+			"bonusMultiplier": 2.0021255384726175
+		},
+		"flucPercent": -26,
+		"multPercent": 13
+	},
+	"gold": {
+		"baseValue": 40,
+		"currentValue": 29,
+		"priceRange": [
+			25.0,
+			70.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 100,
+		"slimeDupeCost": 64,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 1.0034942950889207,
+			"volumeModifier": 0.971875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -28
+	},
+	"forge": {
+		"baseValue": 40,
+		"currentValue": 79,
+		"priceRange": [
+			25.0,
+			70.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 100,
+		"slimeDupeCost": 64,
+		"isHot": 1,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.7712945336293445,
+			"volumeModifier": 0.971875,
+			"bonusMultiplier": 3.5206801729984254
+		},
+		"flucPercent": -26,
+		"multPercent": 98
+	},
+	"time": {
+		"baseValue": 40,
+		"currentValue": 28,
+		"priceRange": [
+			25.0,
+			70.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 100,
+		"slimeDupeCost": 64,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.96352788543972,
+			"volumeModifier": 0.971875,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -30
+	},
+	"quantum": {
+		"baseValue": 80,
+		"currentValue": 45,
+		"priceRange": [
+			40.0,
+			90.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 30,
+		"slimeDupeCost": 0,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.8315699790164645,
+			"volumeModifier": 0.90625,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -44
+	},
+	"nuclear": {
+		"baseValue": 55,
+		"currentValue": 37,
+		"priceRange": [
+			40.0,
+			90.0
+		],
+		"currentVolume": 5.625,
+		"maxVolume": 30,
+		"slimeDupeCost": 0,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.9879812883118051,
+			"volumeModifier": 0.90625,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -33
+	},
+	"burger": {
+		"baseValue": 100,
+		"currentValue": 55,
+		"priceRange": [
+			10.0,
+			150.0
+		],
+		"currentVolume": 0.5625,
+		"maxVolume": 2147000000,
+		"slimeDupeCost": 0,
+		"isHot": 0,
+		"formula": {
+			"marketFluctuation": 0.7447837089933654,
+			"individualFluctuation": 0.7395224130093111,
+			"volumeModifier": 0.9999999998690032,
+			"bonusMultiplier": 1
+		},
+		"flucPercent": -26,
+		"multPercent": -45
+	}
+}

@@ -1,10 +1,3 @@
-// Disables travelling through nether portals for any entity
-// Technically blocks travelling to any dimension in any way including commands
-// But that probably doesn't matter
-ForgeEvents.onEvent("net.minecraftforge.event.entity.EntityTravelToDimensionEvent", e => {
-    e.setCanceled(true)
-})
-
 /**
  * @param {Internal.ExplosionEvent} e
  * Fills a 3x3x3 area around explosions in acid with air

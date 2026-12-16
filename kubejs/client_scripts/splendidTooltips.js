@@ -1,4 +1,4 @@
-let slimeDefData = JsonIO.read("kubejs/server_scripts/slimes/slimeBaseDefinitions.jsonc")
+let slimeDefData = JsonIO.read("kubejs/server_scripts/splendidranching/slimeBaseDefinitions.jsonc")
 
 // Update vars from server, sent to clients automatically every 5 seconds
 let slimeValueData = {}

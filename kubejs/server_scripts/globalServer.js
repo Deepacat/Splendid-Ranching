@@ -17,8 +17,8 @@ const splendid_config = {
     SLIME_MAX_HUNGER: $SlimyConfig.slimeHungerAmount
 }
 
-const slimeBaseDefinitions = JsonIO.read("kubejs/server_scripts/slimes/slimeBaseDefinitions.jsonc")
-const slimeBaseValues = JsonIO.read("kubejs/server_scripts/slimes/slimeBaseValues.jsonc")
+const slimeBaseDefinitions = JsonIO.read("kubejs/server_scripts/splendidranching/slimeBaseDefinitions.jsonc")
+const slimeBaseValues = JsonIO.read("kubejs/server_scripts/splendidranching/slimeBaseValues.jsonc")
 
 // base slimes from splendid slimes that are disabled in this modpack
 const disabledSlimes = ["webby"]

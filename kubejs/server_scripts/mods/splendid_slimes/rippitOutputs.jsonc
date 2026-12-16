@@ -286,7 +286,7 @@
         { "item": "create:zinc_ingot", "count": 32, "weight": 25 }
     ],
     "time": [
-        // Done manually in script        
+        "none" // Recipes done in script (plort_rippit.js)
     ],
 
     // t5
